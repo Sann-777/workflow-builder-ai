@@ -30,13 +30,6 @@ It demonstrates a **complete full-stack deployment** using AWS services, Terrafo
 
 ---
 
-## 🌐 Live Demo
-
-- **FRONTEND**: https://workflowbuilder-app.netlify.app/
-- **BACKEND API**: https://workflowbuilder-api.netlify.app/
-
----
-
 ## Architecture Summary
 
 | Layer                | Stack / Tools                                                  |
